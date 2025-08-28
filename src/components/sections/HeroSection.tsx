@@ -1,4 +1,5 @@
 import React from 'react';
+import Banner from '../../assets/images/home-hero-banner.png'
 
 const HeroSection = () => {
   const scrollToProjects = () => {
@@ -28,7 +29,7 @@ const HeroSection = () => {
         {/* Banner principal */}
         <div className="absolute inset-0 flex items-center justify-center">
           <img
-            src={"/src/assets/images/home-hero-banner.png"}
+            src={Banner}
             alt="Creative laptop banner"
             className="w-full h-full object-cover opacity-90"
           />
